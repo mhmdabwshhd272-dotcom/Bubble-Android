@@ -4,13 +4,13 @@
     <string name="app_name">لهجتنا</string>
     <string name="app_tagline">لهجتنا - ترجم أي شيء على الشاشة، ابحث، وامسح النصوص ورموز QR بدون روت</string>
     <string name="accessibility_service_label">ماسح شاشة لهجتنا</string>
-    <string name="accessibility_service_description">Reads on-screen text inside your selected region while the Bubble overlay is active, and detects excluded sensitive apps to halt scanning automatically (Safe Mode). Bubble never stores screen history or reads passwords.</string>
-    <string name="tile_label">Bubble Screen</string>
-    <string name="safe_mode_blocked_message">Bubble is disabled on this app to protect privacy and avoid interfering with security features.</string>
-    <string name="open_accessibility_settings">Open Bubble Accessibility Settings</string>
+    <string name="accessibility_service_description">Reads on-screen text inside your selected region while the لهجتنا overlay is active, and detects excluded sensitive apps to halt scanning automatically (Safe Mode). Bubble never stores screen history or reads passwords.</string>
+    <string name="tile_label">لهجتنا Screen</string>
+    <string name="safe_mode_blocked_message">لهجتنا is disabled on this app to protect privacy and avoid interfering with security features.</string>
+    <string name="open_accessibility_settings">Open لهجتنا Accessibility Settings</string>
     <string name="lens_unavailable_message">Google Lens is not installed or does not support direct image handoff.</string>
-    <string name="capture_notification_channel">Bubble Screen Capture Session</string>
-    <string name="capture_notification_title">Bubble is scanning selected region</string>
+    <string name="capture_notification_channel">لهجتنا Screen Capture Session</string>
+    <string name="capture_notification_title">لهجتنا is scanning selected region</string>
     <string name="capture_notification_body">In-memory temporary session — tap to stop</string>
 
     <!-- Top Scrollable Navigation Tabs (7 Segments) -->
@@ -24,7 +24,7 @@
 
     <!-- General Segment -->
     <string name="section_status_activation">Status &amp; Activation</string>
-    <string name="btn_try_bubble">Try Bubble Now</string>
+    <string name="btn_try_bubble">Try لهجتنا Now</string>
     <string name="btn_default_assistant">Default Assistant</string>
     <string name="btn_accessibility">Accessibility</string>
     <string name="btn_overlay_optional">Overlay Permission (Optional)</string>
@@ -50,9 +50,9 @@
     <string name="status_models_auto">Auto-download or via Download Languages</string>
     <string name="status_models_count">%1$d language(s) (%2$s)</string>
     <string name="status_last_blocked_app">Last blocked app: %1$s</string>
-    <string name="toast_enable_a11y_or_assistant">Enable Accessibility or set Bubble as your Default Digital Assistant (hold Home button).</string>
-    <string name="toast_open_assistant_manual">Open Settings &gt; Default Apps &gt; Digital Assistant App, then select Bubble.</string>
-    <string name="toast_assistant_ready_hint">Hold Home or swipe from the bottom corner to trigger Bubble Assistant over any app.</string>
+    <string name="toast_enable_a11y_or_assistant">Enable Accessibility or set لهجتنا as your Default Digital Assistant (hold Home button).</string>
+    <string name="toast_open_assistant_manual">Open Settings &gt; Default Apps &gt; Digital Assistant App, then select لهجتنا.</string>
+    <string name="toast_assistant_ready_hint">Hold Home or swipe from the bottom corner to trigger لهجتنا Assistant over any app.</string>
     <string name="section_quick_settings">Quick Settings</string>
     <string name="quick_translation_langs">Translation Languages</string>
     <string name="quick_default_search">Default Search Engine</string>
@@ -60,8 +60,8 @@
     <string name="quick_usage_guide">Usage Guide</string>
     <string name="section_bubble_preview">Active Action Panel Preview</string>
     <string name="bubble_preview_subtitle">Live preview of your currently saved overlay panel configuration.</string>
-    <string name="guide_title">How to Use Bubble</string>
-    <string name="guide_body">1. Set Bubble as your Default Digital Assistant (recommended, no Accessibility needed) OR enable Bubble Accessibility Service.\n\n2. Summon Bubble over any app by holding Home, swiping from a bottom corner, tapping the Accessibility button, or using the Quick Settings tile.\n\n3. Drag to adjust your selection frame, then tap Translate, Search Image, or any custom button on your Action Panel.\n\n4. Safe Mode protects banking, e-wallet, and password apps automatically and always respects Android FLAG_SECURE.</string>
+    <string name="guide_title">How to Use لهجتنا</string>
+    <string name="guide_body">1. Set لهجتنا as your Default Digital Assistant (recommended, no Accessibility needed) OR enable لهجتنا Accessibility Service.\n\n2. Summon لهجتنا over any app by holding Home, swiping from a bottom corner, tapping the Accessibility button, or using the Quick Settings tile.\n\n3. Drag to adjust your selection frame, then tap Translate, Search Image, or any custom button on your Action Panel.\n\n4. Safe Mode protects banking, e-wallet, and password apps automatically and always respects Android FLAG_SECURE.</string>
 
     <!-- Translation Segment -->
     <string name="section_translation">Translation Languages</string>
@@ -93,7 +93,7 @@
     <string name="context_literal">Literal</string>
     <string name="context_natural">Natural</string>
     <string name="context_manga_game">Manga / Game</string>
-    <string name="translation_engine_limitation_note">Note: On-device ML Kit Translate does not expose formal/casual tone switches. Bubble optimizes accuracy through real OCR preprocessing and spatial paragraph/bubble reconstruction.</string>
+    <string name="translation_engine_limitation_note">Note: On-device ML Kit Translate does not expose formal/casual tone switches. لهجتنا optimizes accuracy through real OCR preprocessing and spatial paragraph/bubble reconstruction.</string>
     <string name="btn_edit">Edit</string>
     <string name="section_models_imports">Offline Models &amp; Imports</string>
     <string name="models_separation_note">Imports are separated by runtime: (1) ML Kit offline translation packs (~30 MB each) and (2) Tesseract 5 .traineddata OCR models.</string>
@@ -167,7 +167,7 @@
     <string name="dialog_custom_delay_hint">Enter seconds (0 – 60), e.g. 3 or 1.5</string>
     <string name="toast_invalid_delay">Enter a valid number between 0 and 60 seconds.</string>
     <string name="switch_web_adblocker">Block Ads in Built-in Browser</string>
-    <string name="web_adblocker_subtitle">Locally blocks ad networks and popups inside Bubble\'s Visual Search browser without breaking image upload.</string>
+    <string name="web_adblocker_subtitle">Locally blocks ad networks and popups inside لهجتنا\'s Visual Search browser without breaking image upload.</string>
     <string name="web_adblocker_badge_fmt">🛡 %1$d</string>
     <string name="switch_remember_last_engine">Remember Last Used Engine</string>
     <string name="switch_confirm_upload">Confirm Before Uploading Image</string>
@@ -216,7 +216,7 @@
     <string name="panel_custom_drag_hint">Drag the panel inside the preview screen to position it.</string>
     <string name="btn_reset_position">Reset Position</string>
     <string name="section_panel_buttons">Action Buttons &amp; Order</string>
-    <string name="panel_buttons_subtitle">Default keeps Bubble\'s clean two-button bar (Translate &amp; Search Image). Drag the = handle to reorder. At least one button must stay enabled.</string>
+    <string name="panel_buttons_subtitle">Default keeps لهجتنا\'s clean two-button bar (Translate &amp; Search Image). Drag the = handle to reorder. At least one button must stay enabled.</string>
     <string name="panel_action_full_screen">Full Screen</string>
     <string name="overlay_fullscreen_ready_hint">Full screen selected — adjust edges or choose an action</string>
     <string name="panel_action_copy_image">Copy Image</string>
