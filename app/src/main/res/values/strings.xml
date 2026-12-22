@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Core App -->
-    <string name="app_name">Bubble</string>
-    <string name="app_tagline">Lightweight universal screen toolkit — translate, search, OCR &amp; QR without root</string>
-    <string name="accessibility_service_label">Bubble Screen Scanner</string>
+    <string name="app_name">لهجتنا</string>
+    <string name="app_tagline">لهجتنا - ترجم أي شيء على الشاشة، ابحث، وامسح النصوص ورموز QR بدون روت</string>
+    <string name="accessibility_service_label">ماسح شاشة لهجتنا</string>
     <string name="accessibility_service_description">Reads on-screen text inside your selected region while the Bubble overlay is active, and detects excluded sensitive apps to halt scanning automatically (Safe Mode). Bubble never stores screen history or reads passwords.</string>
     <string name="tile_label">Bubble Screen</string>
     <string name="safe_mode_blocked_message">Bubble is disabled on this app to protect privacy and avoid interfering with security features.</string>
